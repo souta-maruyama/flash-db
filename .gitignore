@@ -1,0 +1,21 @@
+# ビルド成果物 (絶対にアップしない)
+target/
+*.class
+*.jar
+*.war
+
+# Eclipse設定ファイル (他人には不要)
+.settings/
+.classpath
+.project
+bin/
+
+# データファイル (DBの中身はアップしない)
+data/
+*.wal
+*.sst
+*.log
+
+# OSの自動生成ファイル
+.DS_Store
+Thumbs.db
