@@ -1,21 +1,23 @@
-# ビルド成果物 (絶対にアップしない)
+# Maven
 target/
+
+# Java
 *.class
 *.jar
 *.war
+*.log
 
-# Eclipse設定ファイル (他人には不要)
+# Eclipse
 .settings/
 .classpath
 .project
 bin/
 
-# データファイル (DBの中身はアップしない)
+# Data
 data/
 *.wal
 *.sst
-*.log
 
-# OSの自動生成ファイル
+# OS
 .DS_Store
 Thumbs.db
